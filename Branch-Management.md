@@ -426,5 +426,30 @@ git push origin --delete beta/new-feature
 
 ```
 
+> [!NOTE]
+> If you discover bugs during the alpha or beta testing phases, create a specific bug-fixing branch from the respective branch. This ensures that all bug fixes are managed in an isolated environment without affecting the main feature development. Once the bug is fixed, merge the bug-fixing branch back into the original `alpha` or `beta` branch.
 
+**Example:**
 
+##### For Beta:
+
+```bash
+# Create a bug-fixing branch from beta
+git checkout beta/new-feature
+git pull origin beta/new-feature
+git checkout -b beta/bug-feature-new
+
+# Apply bug fixes, then stage, commit, and push changes
+git add .
+npx git-cz
+git push origin beta/bug-feature-new
+
+# Merge the bug-fixing branch back into beta after fixes
+git checkout beta/new-feature
+git merge beta/bug-feature-new
+git push origin beta/new-feature
+
+# Clean up the bug-fixing branch
+git branch -d beta/bug-feature-new
+git push origin --delete beta/bug-feature-new
+```
