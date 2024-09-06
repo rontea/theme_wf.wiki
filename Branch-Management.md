@@ -2,6 +2,9 @@
 
 ### Develop
 
+> [!NOTE]
+> Make sure that you are always in sync with the main branch. Regularly merge changes from `main` into `develop`. This keeps `develop` up to date with the latest stable code and ensures that any work done in `develop` is built on top of the latest changes in `main`.
+
 The **Develop** branch is the main branch for ongoing development. Features are developed in separate branches and merged into `develop` after they are completed and tested.
 
 #### Workflow:
