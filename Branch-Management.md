@@ -453,3 +453,6 @@ git push origin beta/new-feature
 git branch -d beta/bug-feature-new
 git push origin --delete beta/bug-feature-new
 ```
+
+> [!NOTE]
+> **Note:** This note suggests that the naming convention for branches should follow the format: `alpha/scope-feature-name`. For more details, [click here.](https://github.com/rontea/theme_wf/wiki/Suggested-Scopes-Feature)
