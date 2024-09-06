@@ -292,5 +292,86 @@ git push origin alpha/new-feature
 
 ## Beta
 
+The **Beta** branch is used for final testing before a feature or release is merged into the `main` branch. This branch is created from `alpha` and serves as the final checkpoint for quality assurance and pre-release testing. Once everything is verified, the `beta` branch is merged into `main`, and the release can be made public.
+
+### Workflow Overview:
+
+1. **Create a `beta` branch from `alpha`**: Once `alpha` testing is complete, create a `beta` branch for final testing.
+2. **Perform beta testing**: Conduct thorough testing and final bug fixes in the `beta` branch.
+3. **Merge `beta` into `main`**: After successful testing, merge the `beta` branch into `main` for release.
+4. **Update `develop`**: After releasing to `main`, ensure `develop` is updated with any changes from `beta`.
+
+### Steps for Working with Beta Branches
+
+#### Step 1: Create a New Beta Branch
+
+After testing and fixing issues in the `alpha` branch, create a `beta` branch for final testing.
+
+```bash
+# Ensure you're on the alpha branch and it is up to date
+git checkout alpha/new-feature
+git pull origin alpha/new-feature
+
+# Create a new beta branch from the alpha branch
+git checkout -b beta/new-feature
+```
+
+#### Step 2: Perform Beta Testing
+
+Test the feature in the `beta` branch, applying any final bug fixes or adjustments as needed. Once the feature is stable and fully tested, commit your changes.
+
+```bash
+# Make final adjustments or bug fixes
+# Stage and commit changes
+git add .
+npx git-cz  # Use Commitizen for standardized commit messages
+
+# Push the beta branch to the remote repository
+git push origin beta/new-feature
+```
+
+#### Step 3: Merge Beta Branch into Main
+Once beta testing is complete and the feature is ready for release, merge the beta branch into main for production deployment.
+
+```bash
+# Switch to the 'main' branch
+git checkout main
+git pull origin main
+
+# Merge the beta branch into 'main'
+git merge beta/new-feature
+
+# Push the updated 'main' branch to the remote repository
+git push origin main
+
+```
+
+#### Step 4: Update Develop with Beta Changes
+After the beta branch has been merged into main, it's important to update the develop branch with any changes made during beta testing.
+
+```bash
+# Switch to the 'develop' branch
+git checkout develop
+git pull origin develop
+
+# Merge the beta branch into 'develop' to ensure it's up to date
+git merge beta/new-feature
+
+# Push the updated 'develop' branch to the remote repository
+git push origin develop
+
+```
+#### Step 5: Clean Up the Beta Branch
+Once the beta branch has been merged into both main and develop, you can delete the beta branch to keep the repository clean.
+
+```bash
+# Delete the beta branch locally
+git branch -d beta/new-feature
+
+# Delete the beta branch from the remote repository
+git push origin --delete beta/new-feature
+
+```
+
 
 
