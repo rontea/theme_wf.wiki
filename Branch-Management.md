@@ -1,6 +1,6 @@
-### Main branch
+## Main branch
 
-### Develop
+## Develop
 
 > [!NOTE]
 > Make sure that you are always in sync with the main branch. Regularly merge changes from `main` into `develop`. This keeps `develop` up to date with the latest stable code and ensures that any work done in `develop` is built on top of the latest changes in `main`.
@@ -15,14 +15,14 @@
 
 The **Develop** branch is the main branch for ongoing development. Features are developed in separate branches and merged into `develop` after they are completed and tested.
 
-#### Workflow:
+#### Develop Workflow:
 1. **Create a feature branch from `develop`**: All new features should branch off from `develop`.
 2. **Develop and test**: Perform development work in the feature branch, ensuring that it is fully tested.
 3. **Merge back into `develop`**: Once the feature is complete and tested, merge it back into the `develop` branch.
 
-### Feature
+## Feature
 
-### Alpha 
+## Alpha 
 
 In the **Alpha** stage, we move the current `develop` branch into `alpha` for testing. This branch is dedicated to testing and bug fixing before progressing further in the workflow.
 
@@ -73,7 +73,7 @@ git push origin alpha/new-feature
   git push origin develop
   ```
 
-### Beta
+## Beta
 
 
 
