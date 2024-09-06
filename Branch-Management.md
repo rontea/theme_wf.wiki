@@ -40,6 +40,38 @@ The **Develop** branch is the main branch for ongoing development. Features are 
 2. **Develop and test**: Perform development work in the feature branch, ensuring that it is fully tested.
 3. **Merge back into `develop`**: Once the feature is complete and tested, merge it back into the `develop` branch.
 
+#### Develop Steps
+```bash
+# Ensure your 'develop' branch is up to date
+git checkout develop
+git pull origin develop
+
+# Create a new feature branch from 'develop'
+git checkout -b feature/new-feature
+
+# Apply your development changes, bug fixes, or new features
+
+# Stage and commit your changes
+git add .
+npx git-cz  # Commitizen for standardized commit messages
+
+# Push the feature branch to GitHub
+git push origin feature/new-feature
+```
+
+#### Merging Back into `Develop`:
+```bash
+# Switch back to 'develop'
+git checkout develop
+git pull origin develop
+
+# Merge your feature branch into 'develop'
+git merge feature/new-feature
+
+# Push the updated 'develop' branch to GitHub
+git push origin develop
+```
+
 ## Feature
 
 ## Alpha 
