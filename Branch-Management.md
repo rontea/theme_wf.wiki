@@ -72,6 +72,11 @@ git merge feature/new-feature
 git push origin develop
 ```
 
+> [!IMPORTANT]
+> **Always keep** `develop` up to date: Regularly pull the latest changes from `develop` to avoid conflicts.
+> **Feature branches**: All new work should be done in a feature branch and merged into `develop` once complete.
+> **Stable codebase**: Ensure all code merged into `develop` is stable and has been tested.
+
 ## Feature
 
 ## Alpha 
