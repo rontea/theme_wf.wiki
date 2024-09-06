@@ -115,7 +115,7 @@ Example: `feature/media/add-image-upload`
 For plugin or extension development.
 Example: `feature/plugin/create-payment-plugin`
 
-# Scope Suggestions Based on Application Modules
+### Scope Suggestions Based on Application Modules
 
 You can also define scopes based on specific modules or areas of your application, especially if your codebase is modular or follows a microservices architecture. Some examples might include:
 
