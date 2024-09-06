@@ -4,7 +4,7 @@
 
 ### Alpha
 
-```bash
+
 ### Alpha - Sample
 
 In the **Alpha** stage, we move the current `develop` branch into `alpha` for testing. This branch is dedicated to testing and bug fixing before progressing further in the workflow.
