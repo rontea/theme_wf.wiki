@@ -240,56 +240,109 @@ git push origin --delete feature/test-my-new-feature
 
 ## Alpha 
 
-In the **Alpha** stage, we move the current `develop` branch into `alpha` for testing. This branch is dedicated to testing and bug fixing before progressing further in the workflow.
+The **Alpha** branch is used for testing new features after initial development in the `feature` branch and before final testing in the `beta` branch. This branch is created from `develop` and serves as a testing environment to identify and resolve bugs before moving forward.
 
+### Workflow Overview:
 
-#### Workflow:
-1. **Create an `alpha` branch from `develop`**: The `alpha` branch is created from the latest state of `develop` for testing purposes.
-2. **Testing and Bug Fixes**: All tests and bug fixes should happen within the `alpha` branch.
-3. **Move forward after successful testing**: Once testing is complete and no bugs remain, the `alpha` branch will be merged into the next stage (usually `beta` or back into `develop`).
+1. **Create an `alpha` branch from `develop`**: After completing development in the feature branch and merging it into `develop`, create an `alpha` branch for testing.
+2. **Perform alpha testing**: Test and identify bugs within the `alpha` branch. Apply fixes and improvements.
+3. **Merge back into `develop`**: After successful alpha testing, merge the `alpha` branch back into `develop` or proceed to `beta` for final testing.
+4. **Prepare for beta testing**: Once alpha testing is complete and the feature is stable, create a `beta` branch for further testing.
 
-#### Steps:
+### Steps for Working with Alpha Branches
+
+#### Step 1: Create a New Alpha Branch
+
+After merging the feature into `develop`, create a new `alpha` branch to begin testing.
 
 ```bash
 # Ensure your 'develop' branch is up to date
 git checkout develop
 git pull origin develop
 
-# Create an 'alpha' branch from 'develop'
+# Create a new alpha branch from 'develop'
 git checkout -b alpha/new-feature
-
-# Apply necessary bug fixes or testing adjustments
-  # Bug fixes - create a separate branch for fixing bugs found in alpha
-  git checkout -b alpha/new-feature/bug
-  
-  # After bug fixes, switch back to the alpha feature branch
-  git checkout alpha/new-feature
-
-  # Merge the bug fix branch into the alpha feature branch
-  git merge alpha/new-feature/bug
-  
-  # Delete alpha/new-feature/bug
-
-# Stage and commit your changes
-
-git add .
-npx git-cz  # Commitizen for standardized commit messages
-
-# Push the 'alpha' branch to GitHub
-git push origin alpha/new-feature
 ```
-- Bug fixes should stay in the alpha branch during testing.
-- Once testing is complete, merge alpha into beta (or develop), not back into feature.
-  ```bash
-  # After testing is complete, merge alpha into develop
-  git checkout develop
-  git pull origin develop
-  git merge alpha/new-feature
+#### Step 2: Perform Alpha Testing
+Test the feature in the alpha branch and apply bug fixes or improvements as needed. Commit and push the changes after testing.
 
-  # Push the updated develop branch
-  git push origin develop
-  ```
+```bash
+# Make changes or bug fixes
+# Stage and commit changes
+git add .
+npx git-cz  # Use Commitizen for standardized commit messages
 
+# Push the alpha branch to the remote repository
+git push origin alpha/new-feature
+
+```
+#### Step 3: Merge Alpha Branch Back into Develop
+Once testing is complete and the feature is stable, merge the alpha branch back into develop or move forward to the beta branch.
+
+```bash
+# Switch to the 'develop' branch
+git checkout develop
+git pull origin develop
+
+# Merge the alpha branch into 'develop'
+git merge alpha/new-feature
+
+# Push the updated 'develop' branch to the remote repository
+git push origin develop
+
+```
+#### Step 4: Prepare for Beta Testing
+After merging the changes back into develop, create a beta branch from develop for final testing.
+
+```bash
+# Switch to 'develop' and create a new beta branch
+git checkout develop
+git pull origin develop
+git checkout -b beta/new-feature
+
+# Push the beta branch to the remote repository
+git push origin beta/new-feature
+
+```
+#### Step 5: Clean Up the Alpha Branch
+Once the alpha branch has been merged into develop or moved to beta, you can delete the alpha branch to maintain a clean repository.
+
+```bash
+# Delete the alpha branch locally
+git branch -d alpha/new-feature
+
+# Delete the alpha branch from the remote repository
+git push origin --delete alpha/new-feature
+
+```
+
+> [!NOTE]
+> If you discover bugs during the alpha or beta testing phases, create a specific bug-fixing branch from the respective branch. This ensures that all bug fixes are managed in an isolated environment without affecting the main feature development. Once the bug is fixed, merge the bug-fixing branch back into the original `alpha` or `beta` branch.
+
+**Example:**
+
+##### For Alpha:
+
+```bash
+# Create a bug-fixing branch from alpha
+git checkout alpha/new-feature
+git pull origin alpha/new-feature
+git checkout -b alpha/bug-feature-new
+
+# Apply bug fixes, then stage, commit, and push changes
+git add .
+npx git-cz
+git push origin alpha/bug-feature-new
+
+# Merge the bug-fixing branch back into alpha after fixes
+git checkout alpha/new-feature
+git merge alpha/bug-feature-new
+git push origin alpha/new-feature
+
+# Clean up the bug-fixing branch
+git branch -d alpha/bug-feature-new
+git push origin --delete alpha/bug-feature-new
+```
 ## Beta
 
 The **Beta** branch is used for final testing before a feature or release is merged into the `main` branch. This branch is created from `alpha` and serves as the final checkpoint for quality assurance and pre-release testing. Once everything is verified, the `beta` branch is merged into `main`, and the release can be made public.
