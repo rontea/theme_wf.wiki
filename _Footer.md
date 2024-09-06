@@ -1,1 +1,1 @@
-[Home](https://github.com/rontea/theme_wf/blob/main/README.md) | [Todo](https://github.com/rontea/theme_wf/blob/main/TODO.md) | [Development}(https://github.com/rontea/theme_wf/blob/develop/DEVELOPMENT.md) | [Release](https://github.com/rontea/theme_wf/releases)
+[Home](https://github.com/rontea/theme_wf/blob/main/README.md) | [Todo](https://github.com/rontea/theme_wf/blob/main/TODO.md) | [Development](https://github.com/rontea/theme_wf/blob/develop/DEVELOPMENT.md) | [Release](https://github.com/rontea/theme_wf/releases)
