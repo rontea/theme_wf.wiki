@@ -1,0 +1,51 @@
+### Main branch
+
+### Develop
+
+### Alpha
+
+```bash
+### Alpha - Sample
+
+In the **Alpha** stage, we move the current `develop` branch into `alpha` for testing. This branch is dedicated to testing and bug fixing before progressing further in the workflow.
+
+#### Workflow:
+1. **Create an `alpha` branch from `develop`**: The `alpha` branch is created from the latest state of `develop` for testing purposes.
+2. **Testing and Bug Fixes**: All tests and bug fixes should happen within the `alpha` branch.
+3. **Move forward after successful testing**: Once testing is complete and no bugs remain, the `alpha` branch will be merged into the next stage (usually `beta` or back into `develop`).
+
+#### Steps:
+
+```bash
+# Ensure your 'develop' branch is up to date
+git checkout develop
+git pull origin develop
+
+# Create an 'alpha' branch from 'develop'
+git checkout -b alpha/new-feature
+
+# Apply necessary bug fixes or testing adjustments
+  # Bug fixes - create a separate branch for fixing bugs found in alpha
+  git checkout -b alpha/new-feature/bug
+  
+  # After bug fixes, switch back to the alpha feature branch
+  git checkout alpha/new-feature
+
+  # Merge the bug fix branch into the alpha feature branch
+  git merge alpha/new-feature/bug
+  
+  # Delete alpha/new-feature/bug
+
+# Stage and commit your changes
+
+git add .
+npx git-cz  # Commitizen for standardized commit messages
+
+# Push the 'alpha' branch to GitHub
+git push origin alpha/new-feature
+```
+
+### Beta
+
+### Feature
+
