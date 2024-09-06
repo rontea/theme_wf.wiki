@@ -13,7 +13,7 @@ feature/{scope}/{description}
 
 4. Ticket/Issue ID: (Optional) If you're working in a task management system like Jira or GitHub Issues, you can include the ticket number or issue ID. This helps track work more easily.
 
-# Suggested Scopes for Feature Branches
+### Suggested Scopes for Feature Branches
 
 #### auth:
 For authentication-related features.
