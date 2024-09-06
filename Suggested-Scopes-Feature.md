@@ -13,21 +13,20 @@ feature/{scope}/{description}
 
 4. Ticket/Issue ID: (Optional) If you're working in a task management system like Jira or GitHub Issues, you can include the ticket number or issue ID. This helps track work more easily.
 
-% Feature Development:
-feature/dev-add-todo-feature
-feature/ui-update-button-style
+#### Feature Development:
+- `feature/dev-add-todo-feature`
+- `feature/ui-update-button-style`
 
-% Feature Scopes for Specific Modules:
-feature/authentication-add-oauth
-feature/payment-gateway-integration
+#### Feature Scopes for Specific Modules:
+- `feature/authentication-add-oauth`
+- `feature/payment-gateway-integration`
 
-% Multiple Developers on Different Features:
-feature/john-add-search-functionality
-feature/jane-refactor-signup-flow
+#### Multiple Developers on Different Features:
+- `feature/john-add-search-functionality`
+- `feature/jane-refactor-signup-flow`
 
-% Branch Tied to Issue/Task:
-feature/1234-add-search-bar
-
+#### Branch Tied to Issue/Task:
+- `feature/1234-add-search-bar`
 
 ### Suggested Scopes for Feature Branches
 
