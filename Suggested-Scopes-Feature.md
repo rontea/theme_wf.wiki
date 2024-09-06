@@ -15,103 +15,103 @@ feature/{scope}/{description}
 
 # Suggested Scopes for Feature Branches
 
-## auth:
+#### auth:
 For authentication-related features.
 Example: `feature/auth/add-oauth-support`
 
-## api:
+#### api:
 For features involving API development or integrations.
 Example: `feature/api/add-payment-gateway`
 
-## frontend:
+#### frontend:
 For frontend user interface-related work.
 Example: `feature/frontend/add-new-dashboard`
 
-## backend:
+#### backend:
 For backend services, logic, or server-side features.
 Example: `feature/backend/add-logging-service`
 
-## db:
+#### db:
 For database-related changes.
 Example: `feature/db/add-new-tables`
 
-## ui:
+#### ui:
 For changes related to the user interface.
 Example: `feature/ui/update-button-styles`
 
-## ux:
+#### ux:
 For work focused on user experience improvements.
 Example: `feature/ux/improve-onboarding-flow`
 
-## docs:
+#### docs:
 For documentation updates or new documentation.
 Example: `feature/docs/add-api-endpoint-docs`
 
-## test:
+#### test:
 For creating or updating tests.
 Example: `feature/test/add-unit-tests`
 
-## refactor:
+#### refactor:
 For refactoring code without adding new features.
 Example: `feature/refactor/improve-auth-service`
 
-## config:
+#### config:
 For configuration updates or changes.
 Example: `feature/config/update-ci-settings`
 
-## build:
+#### build:
 For changes related to the build process.
 Example: `feature/build/optimize-webpack-config`
 
-## deploy:
+#### deploy:
 For deployment-related work, such as changes to deployment scripts.
 Example: `feature/deploy/improve-rollback-strategy`
 
-## security:
+#### security:
 For security enhancements or fixes.
 Example: `feature/security/add-2fa`
 
-## performance:
+#### performance:
 For performance improvements.
 Example: `feature/performance/optimize-query-performance`
 
-## logging:
+#### logging:
 For logging and monitoring features.
 Example: `feature/logging/add-application-logging`
 
-## i18n:
+#### i18n:
 For internationalization or localization efforts.
 Example: `feature/i18n/add-spanish-translations`
 
-## analytics:
+#### analytics:
 For features involving tracking or analytics.
 Example: `feature/analytics/add-user-tracking`
 
-## notifications:
+#### notifications:
 For features related to notifications or alerts.
 Example: `feature/notifications/add-email-alerts`
 
-## migration:
+#### migration:
 For database or infrastructure migrations.
 Example: `feature/migration/perform-db-schema-update`
 
-## style:
+#### style:
 For updating or standardizing code style or formatting.
 Example: `feature/style/apply-new-eslint-rules`
 
-## ci:
+#### ci:
 For Continuous Integration updates or improvements.
 Example: `feature/ci/improve-circleci-setup`
 
-## feature:
+#### feature:
 General scope for features that don’t fall under a specific module.
 Example: `feature/feature/add-todo-functionality`
 
-## media:
+#### media:
 For handling media-related features like image or video handling.
 Example: `feature/media/add-image-upload`
 
-## plugin:
+#### plugin:
 For plugin or extension development.
 Example: `feature/plugin/create-payment-plugin`
 
@@ -119,34 +119,35 @@ Example: `feature/plugin/create-payment-plugin`
 
 You can also define scopes based on specific modules or areas of your application, especially if your codebase is modular or follows a microservices architecture. Some examples might include:
 
-## user:
+#### user:
 For user management features.
 Example: `feature/user/add-profile-picture`
 
-## admin:
+#### admin:
 For features related to admin functionality.
 Example: `feature/admin/add-dashboard`
 
-## payment:
+#### payment:
 For payment processing features.
 Example: `feature/payment/add-stripe-integration`
 
-## notifications:
+#### notifications:
 For notifications or messaging.
 Example: `feature/notifications/improve-push-notifications`
 
-## dashboard:
+#### dashboard:
 For dashboard or UI components.
 Example: `feature/dashboard/add-charts`
 
-## cart:
+#### cart:
 For e-commerce cart functionality.
 Example: `feature/cart/add-discount-codes`
 
-## order:
+#### order:
 For order management features.
 Example: `feature/order/enable-order-tracking`
 
-## profile:
+#### profile:
 For user profile features.
 Example: `feature/profile/add-user-settings`
+
