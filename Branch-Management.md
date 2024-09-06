@@ -2,6 +2,13 @@
 
 ### Develop
 
+The **Develop** branch is the main branch for ongoing development. Features are developed in separate branches and merged into `develop` after they are completed and tested.
+
+#### Workflow:
+1. **Create a feature branch from `develop`**: All new features should branch off from `develop`.
+2. **Develop and test**: Perform development work in the feature branch, ensuring that it is fully tested.
+3. **Merge back into `develop`**: Once the feature is complete and tested, merge it back into the `develop` branch.
+
 ### Feature
 
 ### Alpha 
