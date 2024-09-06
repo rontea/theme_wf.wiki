@@ -11,6 +11,26 @@
 - **Merge main into develop**: Once main is updated, merge it into develop to bring all new changes into the development branch.
 - **Resolve conflicts**: If there are conflicts during the merge, resolve them before committing.
 - **Test the code**: After merging, ensure everything works properly in develop before continuing development.
+##### Sync Develop with Main Steps:
+  ```bash
+  # Step 1: Switch to the 'main' branch
+  git checkout main
+
+  # Step 2: Pull the latest changes from the remote repository
+  git pull origin main
+
+  # Step 3: Switch to the 'develop' branch
+  git checkout develop
+
+  # Step 4: Merge 'main' into 'develop'
+  git merge main
+
+# Step 5: Resolve any merge conflicts if necessary
+
+# Step 6: Push the updated 'develop' branch to the remote repository
+git push origin develop
+
+  ```
 
 
 The **Develop** branch is the main branch for ongoing development. Features are developed in separate branches and merged into `develop` after they are completed and tested.
