@@ -76,7 +76,8 @@ git push origin develop
 > **Always keep** `develop` up to date: Regularly pull the latest changes from `develop` to avoid conflicts.
 > **Feature branches**: All new work should be done in a feature branch and merged into `develop` once complete.
 > **Stable codebase**: Ensure all code merged into `develop` is stable and has been tested.
-
+> [!NOTE]
+> **Naming convention for branches** should follow the format: `alpha/scope-feature-name`. For more details, [click here.](https://github.com/rontea/theme_wf/wiki/Suggested-Scopes-Feature)
 ## Feature
 
 The **Feature** branch workflow is used for working on individual features or tasks before merging them back into the `develop` branch. Each new feature or bug fix should be developed in its own feature branch, which is then merged into `develop` once the feature is complete and tested.
