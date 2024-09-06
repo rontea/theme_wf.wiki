@@ -2,10 +2,9 @@
 
 ### Develop
 
-### Alpha
+### Feature
 
-
-### Alpha - Sample
+### Alpha 
 
 In the **Alpha** stage, we move the current `develop` branch into `alpha` for testing. This branch is dedicated to testing and bug fixing before progressing further in the workflow.
 
@@ -44,8 +43,19 @@ npx git-cz  # Commitizen for standardized commit messages
 # Push the 'alpha' branch to GitHub
 git push origin alpha/new-feature
 ```
+- Bug fixes should stay in the alpha branch during testing.
+- Once testing is complete, merge alpha into beta (or develop), not back into feature.
+  ```bash
+  # After testing is complete, merge alpha into develop
+  git checkout develop
+  git pull origin develop
+  git merge alpha/new-feature
+
+  # Push the updated develop branch
+  git push origin develop
+  ```
 
 ### Beta
 
-### Feature
+
 
