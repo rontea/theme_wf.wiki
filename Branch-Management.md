@@ -5,6 +5,14 @@
 > [!NOTE]
 > Make sure that you are always in sync with the main branch. Regularly merge changes from `main` into `develop`. This keeps `develop` up to date with the latest stable code and ensures that any work done in `develop` is built on top of the latest changes in `main`.
 
+#### Workflow to Sync Develop with Main:
+
+- **Ensure main is up to date**: Before syncing develop with main, make sure you have the latest changes from main.
+- **Merge main into develop**: Once main is updated, merge it into develop to bring all new changes into the development branch.
+- **Resolve conflicts**: If there are conflicts during the merge, resolve them before committing.
+- **Test the code**: After merging, ensure everything works properly in develop before continuing development.
+
+
 The **Develop** branch is the main branch for ongoing development. Features are developed in separate branches and merged into `develop` after they are completed and tested.
 
 #### Workflow:
