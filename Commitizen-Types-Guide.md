@@ -1,4 +1,4 @@
-## Commit Types Guide
+### Commit Types Guide
 
 - feat: A new feature for the user.
 - fix: A bug fix for the user.
