@@ -65,8 +65,9 @@ The description should provide a brief and clear explanation of what has been do
 ### Avoid overly technical jargon:
 - Make sure your description is understandable by someone unfamiliar with the specific code changes but familiar with the project.
 
+## Samples 
 
-### 1. Feature Additions (new)
+### Feature Additions (new)
 
 #### new(frontend): implement user dashboard UI
 **Description:** Adds a new user dashboard interface on the frontend.
@@ -77,7 +78,7 @@ The description should provide a brief and clear explanation of what has been do
 #### new(api): create endpoint for password reset
 **Description:** Adds a new API endpoint for handling password reset functionality.
 
-### 2. Updates and Improvements (update)
+### Updates and Improvements (update)
 
 #### update(frontend): improve responsiveness for mobile
 **Description:** Enhances the responsiveness of the UI for mobile devices.
@@ -88,7 +89,7 @@ The description should provide a brief and clear explanation of what has been do
 #### update(api): extend user data in profile response
 **Description:** Updates the API to include more user data in profile responses.
 
-### 3. Bug Fixes (fix)
+### Bug Fixes (fix)
 
 #### fix(frontend): correct broken form validation on submit
 **Description:** Fixes an issue with form validation not triggering on submit.
@@ -99,7 +100,7 @@ The description should provide a brief and clear explanation of what has been do
 #### fix(api): resolve 404 error for profile fetch
 **Description:** Fixes an issue where the profile fetch API was incorrectly returning a 404 error.
 
-### 4. Removals (remove)
+### Removals (remove)
 
 #### remove(frontend): delete deprecated user settings page
 **Description:** Removes the old user settings page that is no longer in use.
@@ -110,7 +111,7 @@ The description should provide a brief and clear explanation of what has been do
 #### remove(api): deprecate old user profile endpoint
 **Description:** Deprecates an old API endpoint for fetching user profiles.
 
-### 5. Refactoring (refactor)
+### Refactoring (refactor)
 
 #### refactor(frontend): reorganize components for better readability
 **Description:** Improves the structure of frontend components for easier maintenance.
@@ -121,7 +122,7 @@ The description should provide a brief and clear explanation of what has been do
 #### refactor(api): restructure API response handling logic
 **Description:** Cleans up how API responses are handled without changing their functionality.
 
-### 6. Testing (test)
+### Testing (test)
 
 #### test(frontend): add unit tests for login component
 **Description:** Adds unit tests for the frontend login component.
@@ -132,7 +133,7 @@ The description should provide a brief and clear explanation of what has been do
 #### test(api): mock external API calls in integration tests
 **Description:** Adds mocked external API calls for improved integration testing.
 
-### 7. Documentation (docs)
+### Documentation (docs)
 
 #### docs(frontend): update README with setup instructions
 **Description:** Updates the README with instructions on setting up the frontend.
@@ -143,7 +144,7 @@ The description should provide a brief and clear explanation of what has been do
 #### docs(api): document password reset endpoint
 **Description:** Adds documentation for the password reset API endpoint.
 
-### 8. Chore (chore)
+### Chore (chore)
 
 #### chore(frontend): upgrade React to latest version
 **Description:** Upgrades React to the latest version in the frontend.
@@ -154,7 +155,7 @@ The description should provide a brief and clear explanation of what has been do
 #### chore(ci): configure build pipeline for faster deployments
 **Description:** Adjusts the CI pipeline to improve deployment speed.
 
-### 9. Styling (style)
+### Styling (style)
 
 #### style(frontend): apply consistent button padding
 **Description:** Standardizes button padding across the frontend UI.
@@ -162,7 +163,7 @@ The description should provide a brief and clear explanation of what has been do
 #### style(backend): format code to meet style guide
 **Description:** Formats backend code to follow the project's style guide.
 
-### 10. Performance (perf)
+### Performance (perf)
 
 #### perf(frontend): improve image loading speed
 **Description:** Optimizes frontend image loading for faster performance.
@@ -170,13 +171,12 @@ The description should provide a brief and clear explanation of what has been do
 #### perf(backend): reduce query execution time
 **Description:** Speeds up database query execution for better backend performance.
 
-### 11. CI/CD (ci)
+### CI/CD (ci)
 
 #### ci(deploy): add deployment step to build pipeline
 **Description:** Adds a deployment step to the continuous integration pipeline.
 
 #### ci(test): configure parallel test execution in CI
 **Description:** Improves the CI pipeline by enabling parallel test execution.
-
 
 
