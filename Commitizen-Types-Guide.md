@@ -1,5 +1,9 @@
 ### Commit Types Guide
 
+```bash
+npx git-cz
+```
+
 - feat: A new feature for the user.
 - fix: A bug fix for the user.
 - docs: Documentation only changes.
