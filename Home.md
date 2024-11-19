@@ -1,6 +1,6 @@
 ### Concept Project Description
 
-#### Theme-CW: 
+#### Theme_WF: 
 Project Initializer and TODO Manager is a powerful CLI tool designed to automate the setup of essential project files and enforce CI/CD workflows with a single command. This open-source tool simplifies the project setup process by:
 
 - Automatically copying essential markdown files (TODO.md, CHANGELOG.md, CONTRIBUTING.md, LICENSE, SECURITY.md) and GitHub workflow configurations to establish a standardized project environment.
